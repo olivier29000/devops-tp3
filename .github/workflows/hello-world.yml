@@ -14,11 +14,4 @@ jobs:
 
       - name: Echo Hello World
         run: echo "Hello World"
-  say-good-by:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout du code
-        uses: actions/checkout@v3
-
-      - name: Echo Good by
-        run: echo "Good-by"
+  
